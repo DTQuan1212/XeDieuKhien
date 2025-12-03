@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"chuongtrinhxedieukhien\startup_stm32f103xb.o"
+"chuongtrinhxedieukhien\main.o"
+"chuongtrinhxedieukhien\stm32f1xx_it.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_msp.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_gpio_ex.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_tim.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_tim_ex.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_rcc.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_rcc_ex.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_gpio.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_dma.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_cortex.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_pwr.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_flash.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_flash_ex.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_exti.o"
+"chuongtrinhxedieukhien\stm32f1xx_hal_uart.o"
+"chuongtrinhxedieukhien\system_stm32f1xx.o"
+"chuongtrinhxedieukhien\car.o"
+"chuongtrinhxedieukhien\motor.o"
+"chuongtrinhxedieukhien\pwm.o"
+--strict --scatter "ChuongTrinhXeDieuKhien\ChuongTrinhXeDieuKhien.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ChuongTrinhXeDieuKhien.map" -o ChuongTrinhXeDieuKhien\ChuongTrinhXeDieuKhien.axf
